@@ -1,0 +1,39 @@
+CAMPUSGENIE DEMO DATA — FICTIONAL INSTITUTION
+Institution: Northstar Institute of Technology (FICTIONAL)
+Document ID: NIT-HBK-2026-01
+Document title: Student Handbook 2026–2027
+Department: Student Affairs
+Document type: Handbook
+Published date: 2026-06-01
+Last updated: 2026-06-15
+Academic year: 2026–2027
+Authority: Office of Student Affairs
+Status: DEMO ONLY — NOT AN OFFICIAL POLICY
+Language: English
+
+SECTION 1 — CAMPUS HOURS
+The main academic buildings are open Monday to Friday from 8:00 AM to 6:00 PM.
+The library is open Monday to Saturday from 8:00 AM to 8:00 PM.
+Campus offices are closed on Sundays and on officially declared holidays.
+
+SECTION 2 — ATTENDANCE
+For this fictional demo, students are expected to maintain at least 75 percent attendance in each course.
+Students below the minimum may be asked to meet the course coordinator.
+Any exception must be reviewed by the academic office under the institution's approved process.
+This demo handbook does not define medical-condonation procedures.
+
+SECTION 3 — LIBRARY
+Students may borrow up to three books at a time.
+The standard loan period is fourteen calendar days.
+A student must present a valid campus ID to borrow books.
+Renewals depend on whether another student has reserved the book.
+
+SECTION 4 — STUDENT SUPPORT
+For timetable or course-registration questions, contact the Academic Office.
+For campus facilities and student-welfare questions, contact Student Affairs.
+For library borrowing questions, contact the Library Help Desk.
+Office hours for all help desks are Monday to Friday, 9:30 AM to 4:30 PM.
+
+SECTION 5 — SOURCE AND CITATION NOTE
+Use this document only as fictional retrieval test content.
+Suggested citation label: [NIT-HBK-2026-01, Section X].

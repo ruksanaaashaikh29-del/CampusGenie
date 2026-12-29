@@ -1,0 +1,52 @@
+CAMPUSGENIE DEMO DATA — FICTIONAL INSTITUTION
+Institution: Northstar Institute of Technology (FICTIONAL)
+Document ID: NIT-CAL-2026-27-01
+Document title: Academic Calendar and Holidays — Odd Semester 2026–2027
+Department: Academic Office
+Document type: Academic Calendar
+Published date: 2026-07-01
+Last updated: 2026-07-01
+Academic year: 2026–2027
+Authority: Academic Office
+Status: DEMO TEMPLATE — DATES MARKED PENDING ARE NOT CONFIRMED
+Language: English
+
+SECTION 1 — ACADEMIC TERM DATES: ODD SEMESTER 2026–2027
+Semester commencement: August 10, 2026
+First Internal Assessment (IA-1): September 21–September 24, 2026
+Second Internal Assessment (IA-2): November 16–November 19, 2026
+Last working day: December 5, 2026
+Semester-end practical examinations: December 10–December 18, 2026
+Semester-end theory examinations: December 22, 2026–January 15, 2027
+
+SECTION 2 — DECLARED COLLEGE HOLIDAYS: 2026–2027
+Independence Day: August 15, 2026
+Ganesh Chaturthi: PENDING CONFIRMATION
+Gandhi Jayanti: October 2, 2026
+Dussehra / Vijayadashami: PENDING CONFIRMATION
+Karnataka Rajyotsava: November 1, 2026
+Deepavali holidays: PENDING CONFIRMATION
+Christmas: December 25, 2026
+Makar Sankranti: January 14, 2027
+Republic Day: January 26, 2027
+
+SECTION 3 — SATURDAY WORKING-DAY POLICY
+First and third Saturdays: Full working day following Monday's timetable.
+Second and fourth Saturdays: Holiday for students unless a special workshop or examination is notified.
+
+SECTION 4 — IMPORTANT INTERPRETATION RULES
+1. Dates explicitly listed in Sections 1 and 2 are demo calendar entries and must not be represented as a real institution's official calendar.
+2. Holiday entries marked PENDING CONFIRMATION do not have a confirmed date or date range in this document.
+3. If a student asks for a pending holiday date, state that the available calendar does not specify it. Do not guess or calculate a date.
+4. The Saturday policy may have exceptions when a special workshop or examination is officially notified.
+5. Do not infer that an examination date is a holiday.
+6. If a later approved calendar replaces this document, retrieve the latest active version according to the document-version policy.
+
+SECTION 5 — SUGGESTED SOURCE CITATIONS
+Academic term dates: [NIT-CAL-2026-27-01, Section 1]
+Declared college holidays: [NIT-CAL-2026-27-01, Section 2]
+Saturday working-day policy: [NIT-CAL-2026-27-01, Section 3]
+Pending-date handling: [NIT-CAL-2026-27-01, Section 4]
+
+DEMO DATA WARNING
+This is fictional test content for CampusGenie RAG development. It is not an official academic calendar and must not be used to make real academic or travel decisions.

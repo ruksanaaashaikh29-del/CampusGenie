@@ -1,0 +1,38 @@
+CAMPUSGENIE DEMO DATA — MULTILINGUAL TEST QUERIES
+Institution: Northstar Institute of Technology (FICTIONAL)
+Document ID: NIT-LANG-TEST-2026-01
+Document title: English, Kannada and Hindi Query Test Set
+Department: CampusGenie Evaluation
+Document type: Test Queries
+Published date: 2026-07-25
+Status: DEMO ONLY — NOT POLICY CONTENT
+
+PURPOSE
+These are sample student questions for testing multilingual input and retrieval.
+They are not authoritative answers. The chatbot should retrieve answers from the handbook, syllabus, or events documents and cite those source documents.
+
+ENGLISH
+1. What is the minimum attendance requirement?
+2. How many books can I borrow from the library?
+3. When is TechNova scheduled?
+4. Which subjects are listed in Semester 1?
+5. What are the library opening hours?
+
+KANNADA
+1. ಕನಿಷ್ಠ ಹಾಜರಾತಿ ಎಷ್ಟು ಇರಬೇಕು?
+2. ಗ್ರಂಥಾಲಯದಿಂದ ಒಂದೇ ಸಮಯದಲ್ಲಿ ಎಷ್ಟು ಪುಸ್ತಕಗಳನ್ನು ಪಡೆಯಬಹುದು?
+3. ಟೆಕ್ನೋವಾ ಕಾರ್ಯಕ್ರಮ ಯಾವಾಗ ನಡೆಯುತ್ತದೆ?
+4. ಮೊದಲ ಸೆಮಿಸ್ಟರ್‌ನಲ್ಲಿ ಯಾವ ವಿಷಯಗಳಿವೆ?
+5. ಗ್ರಂಥಾಲಯದ ಸಮಯ ಯಾವುದು?
+
+HINDI
+1. न्यूनतम उपस्थिति कितनी होनी चाहिए?
+2. पुस्तकालय से एक बार में कितनी किताबें ले सकते हैं?
+3. टेक्नोवा कार्यक्रम कब आयोजित होगा?
+4. पहले सेमेस्टर में कौन-कौन से विषय हैं?
+5. पुस्तकालय का समय क्या है?
+
+EVALUATION NOTE
+For every language, check whether the system retrieves the correct source document and returns the answer in the student's language.
+A translated query must not change numbers, dates, course codes, or policy conditions.
+Suggested citation labels must point to the source document that contains the answer, not to this test-query file.

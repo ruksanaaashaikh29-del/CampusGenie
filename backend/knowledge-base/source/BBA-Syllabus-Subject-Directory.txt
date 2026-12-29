@@ -1,0 +1,108 @@
+
+CAMPUSGENIE – SYLLABUS & SUBJECT DIRECTORY
+
+Institution: Northstar Institute of Technology
+Document ID: CG-BBA-SYL-001
+Department: BBA
+Semester: 3
+Document Type: Syllabus and Subject Directory
+Data Status: Fictional demo data for RAG testing
+Version: 1.0
+
+==================================================
+SUBJECT 1
+==================================================
+
+Subject Code: BBA-301
+Subject Name: Financial Accounting
+Department: BBA
+Semester: 3
+Credits: 4 (4 Theory)
+
+UNIT 1: INTRODUCTION TO FINANCIAL ACCOUNTING
+- Meaning and objectives of accounting.
+- Accounting principles and concepts.
+- Accounting standards: basic introduction.
+- Journal entries and ledger posting.
+- Preparation of trial balance.
+
+UNIT 2: FINAL ACCOUNTS
+- Preparation of trading accounts.
+- Profit and loss accounts.
+- Balance sheet preparation.
+- Adjustments in final accounts.
+- Introduction to financial statement analysis.
+
+UNIT 3: ACCOUNTING APPLICATIONS
+- Depreciation methods.
+- Bills of exchange.
+- Bank reconciliation statements.
+- Rectification of accounting errors.
+- Practical accounting problems.
+
+UNIT 4: COMPANY ACCOUNTS
+- Introduction to company accounting.
+- Share capital concepts.
+- Issue of shares.
+- Basic company financial statements.
+- Interpretation of financial statements.
+
+RECOMMENDED TEXTBOOKS:
+1. Financial Accounting – S.N. Maheshwari and S.K. Maheshwari.
+2. Double Entry Book Keeping – T.S. Grewal.
+
+--------------------------------------------------
+
+==================================================
+SUBJECT 2
+==================================================
+
+Subject Code: BBA-302
+Subject Name: Marketing Management
+Department: BBA
+Semester: 3
+Credits: 4 (4 Theory)
+
+UNIT 1: INTRODUCTION TO MARKETING
+- Meaning and scope of marketing.
+- Marketing concepts and orientations.
+- Marketing environment.
+- Consumer buying behaviour.
+- Introduction to marketing research.
+
+UNIT 2: MARKET SEGMENTATION AND PRODUCT STRATEGY
+- Market segmentation.
+- Target market selection.
+- Market positioning.
+- Product planning and development.
+- Branding, packaging and product life cycle.
+
+UNIT 3: PRICING AND DISTRIBUTION
+- Pricing objectives and methods.
+- Factors influencing pricing decisions.
+- Distribution channels.
+- Retailing and wholesaling.
+- Supply chain basics.
+
+UNIT 4: PROMOTION AND MODERN MARKETING
+- Promotion mix.
+- Advertising and sales promotion.
+- Personal selling and public relations.
+- Introduction to digital marketing.
+- Social media marketing concepts.
+
+RECOMMENDED TEXTBOOKS:
+1. Marketing Management – Philip Kotler and Kevin Lane Keller.
+2. Marketing Management: Text and Cases – S. Ramaswamy and S. Namakumari.
+
+--------------------------------------------------
+
+END OF DOCUMENT
+
+RAG RETRIEVAL NOTES:
+- Department filter: BBA
+- Semester metadata: 3
+- Subject codes: BBA-301, BBA-302
+- Use subject code or subject name for subject-level retrieval.
+- Do not return BCA syllabus records for BBA-specific queries.
+- If a requested topic is not covered in this document, state that the information is unavailable in the current knowledge base.

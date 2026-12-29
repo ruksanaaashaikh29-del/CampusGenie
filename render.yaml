@@ -1,0 +1,38 @@
+services:
+  - type: web
+    name: campusgenie-api
+    runtime: node
+    plan: free
+    buildCommand: bun install --frozen-lockfile && bun run build:backend
+    startCommand: node backend/dist/server.js
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: LOG_LEVEL
+        value: info
+      - key: API_VERSION
+        value: 0.1.0
+      - key: REQUEST_BODY_LIMIT
+        value: 100kb
+      - key: CORS_ALLOWED_ORIGINS
+        sync: false
+      - key: APP_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-helium
+      - key: GEMINI_THINKING_LEVEL
+        value: low
+      - key: GEMINI_EMBEDDING_MODEL
+        value: gemini-embedding-2
+      - key: GEMINI_EMBEDDING_DIMENSIONS
+        value: '768'
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: SUPABASE_REQUEST_TIMEOUT_MS
+        value: '10000'

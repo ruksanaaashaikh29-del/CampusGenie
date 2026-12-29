@@ -1,0 +1,144 @@
+CAMPUSGENIE – EXAMINATION AND ATTENDANCE RULES
+
+Institution: Northstar Institute of Technology
+Document ID: NIT-EXAM-RULES-2026-01
+Document Type: Examination and Attendance Policy
+Applicable To: All Departments
+Data Status: Fictional demo data for RAG testing
+Version: 1.0
+
+==================================================
+RULE 1: MINIMUM ATTENDANCE REQUIREMENT
+==================================================
+
+Rule ID: EXAM-ATT-001
+Category: Attendance
+Applicable To: Theory and Practical Subjects
+
+1. Students must maintain a minimum attendance of 75% in each theory and practical subject to be eligible for semester-end examinations.
+
+2. Students whose attendance is between 65% and 74% due to genuine medical reasons or official college representation must submit a condonation application.
+
+3. The condonation application must include a valid medical certificate or relevant supporting documents.
+
+4. The application must be submitted to the Principal / HOD at least 10 days before the commencement of examinations.
+
+5. Students with attendance below 65% will be detained from appearing in the examination for that subject, as per university rules.
+
+Important:
+- Attendance eligibility is calculated separately for each subject.
+- Condonation is subject to approval.
+- Students must not assume that submitting an application guarantees eligibility.
+
+==================================================
+RULE 2: INTERNAL ASSESSMENT (IA) AND MISSED TESTS
+==================================================
+
+Rule ID: EXAM-IA-001
+Category: Internal Assessment
+Applicable To: All Departments
+
+1. Two Internal Assessments are conducted every semester:
+   - IA-1
+   - IA-2
+
+2. Missing an Internal Assessment without prior permission results in zero marks for that test.
+
+3. Re-tests may be permitted in the following circumstances:
+   - Official college sports representation.
+   - Official college event representation.
+   - Hospitalization cases.
+
+4. Re-tests require approval from the HOD.
+
+5. Eligible students must submit their re-test request within 3 working days.
+
+Important:
+- Re-test approval is not automatic.
+- Supporting documents may be required.
+- Final approval rests with the HOD.
+
+==================================================
+RULE 3: HALL TICKET AND EXAMINATION DAY GUIDELINES
+==================================================
+
+Rule ID: EXAM-HALL-001
+Category: Examination Guidelines
+Applicable To: All Students
+
+1. Hall tickets can be collected from the Exam Section / Student Portal.
+
+2. Hall tickets are made available 3 days before the examination.
+
+3. Students must clear all outstanding fee dues before collecting or accessing their hall tickets.
+
+4. Students must carry both of the following to the examination hall:
+   - College Identity Card.
+   - Examination Hall Ticket.
+
+5. Mobile phones are strictly prohibited inside examination rooms.
+
+6. Smartwatches are strictly prohibited inside examination rooms.
+
+Important:
+- Students should check their hall ticket details before the examination.
+- Students must follow examination instructions issued by the college.
+
+==================================================
+RULE 4: REVALUATION AND PHOTOCOPY OF ANSWER SCRIPTS
+==================================================
+
+Rule ID: EXAM-REV-001
+Category: Results and Revaluation
+Applicable To: All Students
+
+1. Applications for answer script photocopy and revaluation open within 5 days of result declaration.
+
+2. Students can submit applications through:
+   - University Portal.
+   - Examination Cell Counter.
+
+3. The application fee is charged per paper.
+
+4. The exact fee amount is PENDING CONFIRMATION.
+
+5. The official university portal URL is PENDING CONFIRMATION.
+
+Important:
+- Students should verify the applicable fee before submitting an application.
+- The deadline must be checked against the official result notification.
+- Revaluation and photocopy procedures are subject to university regulations.
+
+==================================================
+PENDING INFORMATION
+==================================================
+
+The following details require confirmation before this document can be treated as a finalized institutional policy:
+
+1. Condonation authority: Principal, HOD, or both.
+2. Official hall ticket collection method: Exam Section, Student Portal, or both.
+3. Revaluation application fee per paper.
+4. Official University Portal URL.
+5. Confirmation that the stated attendance thresholds and deadlines match applicable university regulations.
+
+==================================================
+END OF DOCUMENT
+==================================================
+
+RAG RETRIEVAL METADATA
+
+Document ID: NIT-EXAM-RULES-2026-01
+Category: Examination Rules
+Department: All Departments
+Keywords:
+attendance, 75 percent attendance, 65 percent attendance,
+condonation, medical certificate, detained, internal assessment,
+IA-1, IA-2, missed test, retest, HOD approval,
+hall ticket, examination guidelines, mobile phone,
+smartwatch, revaluation, photocopy, answer script.
+
+RETRIEVAL INSTRUCTIONS:
+- Retrieve the relevant rule using its Rule ID or keywords.
+- Apply the same rules across departments unless an official department-specific exception exists.
+- Never invent pending fees, URLs, or approval authorities.
+- If a student asks about a specific eligibility decision, explain the relevant rule and clarify that final approval depends on the authorized college/university authority.

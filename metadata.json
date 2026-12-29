@@ -1,0 +1,6 @@
+{
+  "name": "CampusGenie",
+  "description": "Hybrid RAG-based AI Campus Assistant for Northstar Institute of Technology (fictional demo institution).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

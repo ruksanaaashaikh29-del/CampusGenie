@@ -1,0 +1,39 @@
+CAMPUSGENIE DEMO DATA — FICTIONAL INSTITUTION
+Document ID: CG-BCA-TT-001
+Department: BCA
+Document Type: Class and Lab Timetable
+Status: Fictional demo data only
+
+BCA CLASS AND LAB TIMETABLE
+
+Time: 9:30 AM–10:30 AM | 10:30 AM–11:30 AM | 11:45 AM–12:45 PM | 12:45 PM–1:45 PM | 2:30 PM–4:30 PM
+
+Monday:
+Data Structures | Database Management Systems | Operating Systems | Mathematics | Batch A: DBMS Lab / Batch B: OS Lab
+
+Tuesday:
+Database Management Systems | Operating Systems | Data Structures | Computer Networks | Batch B: DBMS Lab / Batch A: OS Lab
+
+Wednesday:
+Operating Systems | Data Structures | Mathematics | Database Management Systems | Library / Sports / Mentoring
+
+Thursday:
+Mathematics | Computer Networks | Database Management Systems | Data Structures | Project / Skill Lab
+
+Friday:
+Computer Networks | Mathematics | Operating Systems | Data Structures | Seminar / Aptitude
+
+Saturday:
+Data Structures | Database Management Systems | Operating Systems | No class | No class
+
+LAB BATCH NOTES
+- Monday: Batch A attends DBMS Lab; Batch B attends OS Lab.
+- Tuesday: Batch B attends DBMS Lab; Batch A attends OS Lab.
+- Students should follow their assigned lab batch.
+- This is fictional sample data for testing CampusGenie.
+
+SOURCE CITATION
+[CG-BCA-TT-001, BCA Class and Lab Timetable]
+
+DEPARTMENT FILTER
+BCA

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+backend/dist/
+coverage/
+test-results/
+playwright-report/
+bun.lock
+docs/
+README.md
+metadata.json
+public/assets/
+.aistudio/

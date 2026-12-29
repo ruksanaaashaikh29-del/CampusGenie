@@ -1,0 +1,45 @@
+CAMPUSGENIE DEMO DATA — FICTIONAL INSTITUTION
+Institution: Northstar Institute of Technology (FICTIONAL)
+Document ID: NIT-EVT-2026-01
+Document title: Campus Events Calendar — August to October 2026
+Department: Student Affairs
+Document type: Events Calendar
+Published date: 2026-07-20
+Last updated: 2026-07-25
+Academic year: 2026–2027
+Authority: Student Affairs and Events Committee
+Status: DEMO ONLY — ALL EVENTS ARE FICTIONAL
+Language: English
+
+SECTION 1 — TECHNOVA
+Date: 2026-08-21
+Time: 9:30 AM to 5:00 PM
+Venue: Main Auditorium
+Audience: All students
+Description: A student technology showcase with project demonstrations and invited talks.
+Registration: Demo registration closes on 2026-08-17.
+
+SECTION 2 — LITERARY WEEK
+Date: 2026-09-09 to 2026-09-11
+Time: 10:00 AM to 4:00 PM
+Venue: Central Library Seminar Hall
+Audience: All students
+Description: Debate, creative writing, poetry reading, and book discussion activities.
+Registration: Sign-up at the Student Affairs desk by 2026-09-05.
+
+SECTION 3 — SPORTS DAY
+Date: 2026-10-03
+Time: 8:00 AM to 4:30 PM
+Venue: College Sports Ground
+Audience: Registered student teams
+Description: Inter-department athletics and team games.
+Registration: Team entries close on 2026-09-25.
+
+SECTION 4 — EVENT INFORMATION RULE
+Event dates and venues in this file are fictional test values.
+If a question asks about an event not listed here, the chatbot must say that the available documents do not contain that information.
+Do not invent additional events, dates, venues, or registration links.
+
+SECTION 5 — SOURCE AND CITATION NOTE
+Use this document only as fictional retrieval test content.
+Suggested citation label: [NIT-EVT-2026-01, Section X].

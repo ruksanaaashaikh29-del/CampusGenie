@@ -1,0 +1,44 @@
+CAMPUSGENIE DEMO DATA — FICTIONAL INSTITUTION
+Institution: Northstar Institute of Technology (FICTIONAL)
+Document ID: NIT-CSE-SYL-2026-01
+Document title: B.Tech Computer Science — Semester 1 Syllabus
+Department: Computer Science and Engineering
+Document type: Syllabus
+Published date: 2026-06-10
+Last updated: 2026-06-10
+Academic year: 2026–2027
+Authority: Department of Computer Science and Engineering
+Status: DEMO ONLY — NOT AN OFFICIAL SYLLABUS
+Language: English
+
+SECTION 1 — COURSE LIST
+CSE101 — Programming Fundamentals — 4 credits
+MAT101 — Engineering Mathematics I — 4 credits
+PHY101 — Applied Physics — 3 credits
+ENG101 — Communication Skills — 2 credits
+MEC101 — Engineering Workshop — 2 credits
+
+SECTION 2 — CSE101 PROGRAMMING FUNDAMENTALS
+Course objective: Introduce problem-solving, algorithms, and basic programming concepts.
+Units:
+1. Problem-solving methods and flowcharts.
+2. Variables, data types, operators, and expressions.
+3. Conditional statements and loops.
+4. Functions and modular programming.
+5. Arrays, strings, and introductory debugging.
+Assessment pattern: Internal assessment 40 marks; end-semester examination 60 marks.
+Total: 100 marks.
+
+SECTION 3 — MAT101 ENGINEERING MATHEMATICS I
+Topics include matrices, differential calculus, integral calculus, and introductory differential equations.
+Assessment pattern: Internal assessment 40 marks; end-semester examination 60 marks.
+Total: 100 marks.
+
+SECTION 4 — GENERAL ACADEMIC NOTE
+The course coordinator may publish supplementary reading material during the semester.
+Students should verify the latest course announcements through the official academic channel.
+No examination timetable is specified in this syllabus.
+
+SECTION 5 — SOURCE AND CITATION NOTE
+Use this document only as fictional retrieval test content.
+Suggested citation label: [NIT-CSE-SYL-2026-01, Section X].

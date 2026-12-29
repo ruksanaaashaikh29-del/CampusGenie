@@ -1,0 +1,108 @@
+
+CAMPUSGENIE – SYLLABUS & SUBJECT DIRECTORY
+
+Institution: Northstar Institute of Technology
+Document ID: CG-BCA-SYL-001
+Department: BCA
+Semester: 3
+Document Type: Syllabus and Subject Directory
+Data Status: Fictional demo data for RAG testing
+Version: 1.0
+
+==================================================
+SUBJECT 1
+==================================================
+
+Subject Code: BCA-302
+Subject Name: Database Management Systems
+Department: BCA
+Semester: 3
+Credits: 4 (3 Theory + 1 Practical)
+
+UNIT 1: INTRODUCTION TO DATABASE SYSTEMS
+- Introduction to database management systems.
+- Database architecture and data models.
+- Entity Relationship (ER) diagrams.
+- Relational database concepts.
+- Keys, constraints and relationships.
+
+UNIT 2: SQL AND DATABASE DESIGN
+- Introduction to Structured Query Language (SQL).
+- Data Definition Language and Data Manipulation Language.
+- SQL queries, joins and views.
+- Functional dependencies.
+- Database normalization: 1NF, 2NF and 3NF.
+
+UNIT 3: TRANSACTIONS AND CONCURRENCY
+- Database transaction concepts.
+- ACID properties.
+- Transaction states.
+- Concurrency control.
+- Database recovery techniques.
+
+UNIT 4: ADVANCED DATABASE CONCEPTS
+- Indexing and hashing.
+- Query processing and optimization basics.
+- Introduction to distributed databases.
+- Introduction to NoSQL databases.
+- Database security and access control.
+
+RECOMMENDED TEXTBOOKS:
+1. Database System Concepts – Abraham Silberschatz, Henry F. Korth and S. Sudarshan.
+2. Database Management Systems – Raghu Ramakrishnan and Johannes Gehrke.
+
+--------------------------------------------------
+
+==================================================
+SUBJECT 2
+==================================================
+
+Subject Code: BCA-303
+Subject Name: Data Structures
+Department: BCA
+Semester: 3
+Credits: 4 (3 Theory + 1 Practical)
+
+UNIT 1: FUNDAMENTALS OF DATA STRUCTURES
+- Introduction to data structures.
+- Classification of data structures.
+- Algorithms and complexity analysis.
+- Arrays and their operations.
+- Introduction to recursion.
+
+UNIT 2: LINEAR DATA STRUCTURES
+- Linked lists and their types.
+- Operations on linked lists.
+- Stack operations and applications.
+- Queue and circular queue.
+- Applications of stacks and queues.
+
+UNIT 3: NON-LINEAR DATA STRUCTURES
+- Introduction to trees.
+- Binary trees and binary search trees.
+- Tree traversal techniques.
+- Heaps and priority queues.
+- Basic graph concepts.
+
+UNIT 4: SEARCHING AND SORTING
+- Linear search and binary search.
+- Bubble sort, selection sort and insertion sort.
+- Merge sort and quick sort.
+- Hashing concepts.
+- Introduction to graph traversal.
+
+RECOMMENDED TEXTBOOKS:
+1. Data Structures Using C – Reema Thareja.
+2. Data Structures and Algorithm Analysis – Mark Allen Weiss.
+
+--------------------------------------------------
+
+END OF DOCUMENT
+
+RAG RETRIEVAL NOTES:
+- Department filter: BCA
+- Semester metadata: 3
+- Subject codes: BCA-302, BCA-303
+- Use subject code or subject name for subject-level retrieval.
+- Do not return BBA syllabus records for BCA-specific queries.
+- If a requested topic is not covered in this document, state that the information is unavailable in the current knowledge base.
