@@ -86,6 +86,7 @@ export async function apiRequest<T>(
   }
 
   const requestId = response.headers.get('x-request-id') ?? undefined;
+  const contentType = response.headers.get('content-type') ?? '';
   let data: unknown;
   try {
     data = await response.json();
@@ -95,11 +96,31 @@ export async function apiRequest<T>(
 
   if (!response.ok) {
     const errPayload = data as ClientApiErrorPayload | null;
+    const isLikelyMissingBackend =
+      !clientConfig.apiBaseUrl &&
+      (response.status === 404 ||
+        response.status === 405 ||
+        contentType.toLowerCase().includes('text/html'));
     throw new ApiClientError(
       response.status,
-      errPayload?.error?.code ?? 'HTTP_ERROR',
-      errPayload?.error?.message ?? 'Unable to reach the CampusGenie API.',
+      errPayload?.error?.code ??
+        (isLikelyMissingBackend ? 'API_NOT_CONFIGURED' : 'HTTP_ERROR'),
+      errPayload?.error?.message ??
+        (isLikelyMissingBackend
+          ? 'CampusGenie backend API URL is not configured (VITE_API_BASE_URL) or the backend server is unreachable.'
+          : 'Unable to reach the CampusGenie API.'),
       errPayload?.requestId ?? requestId,
+    );
+  }
+
+  if (data === null && response.status !== 204) {
+    throw new ApiClientError(
+      502,
+      !clientConfig.apiBaseUrl ? 'API_NOT_CONFIGURED' : 'INVALID_API_RESPONSE',
+      !clientConfig.apiBaseUrl
+        ? 'CampusGenie backend API URL is not configured (VITE_API_BASE_URL) — received HTML instead of JSON.'
+        : 'Received an unexpected non-JSON response from the CampusGenie API.',
+      requestId,
     );
   }
 

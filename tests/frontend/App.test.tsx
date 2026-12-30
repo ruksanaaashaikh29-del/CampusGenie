@@ -544,4 +544,44 @@ describe('CampusGenie Redesigned UI & Auth Journey', () => {
       vi.unstubAllGlobals();
     }
   });
+
+  it('surfaces a clear API configuration alert when health returns HTML or auth hits 405 without VITE_API_BASE_URL', async () => {
+    vi.spyOn(globalThis, 'fetch').mockImplementation(async (input) => {
+      const url = String(input);
+      if (url.endsWith('/api/health')) {
+        return new Response('<!doctype html><html><body>SPA</body></html>', {
+          status: 200,
+          headers: { 'Content-Type': 'text/html' },
+        });
+      }
+      if (url.endsWith('/api/auth/session')) {
+        return new Response('Method Not Allowed', {
+          status: 405,
+          headers: { 'Content-Type': 'text/plain' },
+        });
+      }
+      return jsonResponse({ status: 'ok' });
+    });
+
+    render(<App />);
+
+    expect(
+      await screen.findByText(
+        /VITE_API_BASE_URL.*received HTML instead of JSON/i,
+      ),
+    ).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Log in' }));
+    const dialog = screen.getByRole('dialog');
+    fireEvent.click(
+      within(dialog).getByRole('button', { name: /Use sample demo account/i }),
+    );
+    fireEvent.click(within(dialog).getByRole('button', { name: 'Log in' }));
+
+    expect(
+      await within(dialog).findByText(
+        /CampusGenie backend API URL is not configured \(VITE_API_BASE_URL\)/i,
+      ),
+    ).toBeInTheDocument();
+  });
 });
